@@ -2,9 +2,9 @@
 
 **Production-grade Team Task & Incident Tracker REST API**
 
-PulseAPI is a production-grade backend service designed to demonstrate real-world software engineering practices, including clean architecture, authentication, caching, observability, testing, and CI.
+PulseAPI is a production-grade backend service designed to demonstrate real-world software engineering practices, including clean architecture, authentication, caching, observability, testing, and CI/CD. Built with FastAPI, PostgreSQL, Redis, and Docker, it showcases scalable API design, reliability-focused patterns, and developer-friendly tooling.
 
-A complete backend service built with FastAPI, PostgreSQL, Redis, and Docker — demonstrating clean architecture, auth, caching, observability, and CI/CD best practices.
+This project emphasizes production concerns such as maintainability, performance tradeoffs, and developer experience.
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.109+-green)
