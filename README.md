@@ -23,10 +23,10 @@ This project emphasizes production concerns such as maintainability, performance
                │
 ┌──────────────▼───────────────────────────────────────────────┐
 │  FastAPI Application                                         │
-│  ┌─────────────┐  ┌──────────────┐  ┌────────────────────┐  │
-│  │  Middleware  │  │  Exception   │  │   OpenAPI / Docs   │  │
-│  │ RequestID   │  │  Handlers    │  │   /docs  /redoc    │  │
-│  │ Metrics     │  └──────────────┘  └────────────────────┘  │
+│  ┌─────────────┐  ┌──────────────┐  ┌────────────────────┐   │
+│  │  Middleware │  │  Exception   │  │   OpenAPI / Docs   │   │
+│  │ RequestID   │  │  Handlers    │  │   /docs  /redoc    │   │
+│  │ Metrics     │  └──────────────┘  └────────────────────┘   │
 │  │ CORS        │                                             │
 │  └──────┬──────┘                                             │
 │         │                                                    │
@@ -48,17 +48,17 @@ This project emphasizes production concerns such as maintainability, performance
 └─────────┼────────────────────────────────────────────────────┘
           │
     ┌─────▼─────┐     ┌───────────┐
-    │ PostgreSQL │     │   Redis   │
-    │  (data)    │     │ (cache +  │
-    │            │     │  rate     │
-    │            │     │  limit)   │
+    │ PostgreSQL│     │   Redis   │
+    │  (data)   │     │ (cache +  │
+    │           │     │  rate     │
+    │           │     │  limit)   │
     └───────────┘     └───────────┘
 ```
 
 ## Tech Stack
 
-| Component       | Technology                          |
-|----------------|-------------------------------------|
+| Component       | Technology                         |
+|---------------- |------------------------------------|
 | Language        | Python 3.11+                       |
 | Framework       | FastAPI                            |
 | Database        | PostgreSQL 16 + SQLAlchemy 2.x     |
@@ -171,13 +171,13 @@ make fmt
 ## API Endpoints
 
 ### Authentication
-| Method | Endpoint              | Description            |
-|--------|-----------------------|------------------------|
-| POST   | `/api/v1/auth/register` | Register new user    |
-| POST   | `/api/v1/auth/login`    | Login, get tokens    |
-| POST   | `/api/v1/auth/refresh`  | Refresh access token |
-| POST   | `/api/v1/auth/logout`   | Logout               |
-| GET    | `/api/v1/auth/me`       | Get current user     |
+| Method | Endpoint                | Description            |
+|--------|-------------------------|------------------------|
+| POST   | `/api/v1/auth/register` | Register new user      |
+| POST   | `/api/v1/auth/login`    | Login, get tokens      |
+| POST   | `/api/v1/auth/refresh`  | Refresh access token   |
+| POST   | `/api/v1/auth/logout`   | Logout                 |
+| GET    | `/api/v1/auth/me`       | Get current user       |
 
 ### Projects
 | Method | Endpoint                  | Description         |
